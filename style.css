@@ -33,7 +33,7 @@ body {
 }
 
 .logo {
-  height: 36px;
+  height: 100px;
   width: auto;
   object-fit: contain;
   filter: invert(1);
