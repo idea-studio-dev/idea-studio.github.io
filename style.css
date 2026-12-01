@@ -32,9 +32,11 @@ body {
   font-weight: 700;
 }
 
+.site-header img,
 .logo {
-  width: 60px;
-  height: 60px;
+  width: 48px !important;
+  height: 48px !important;
+  max-width: none !important;
   object-fit: contain;
 }
 
