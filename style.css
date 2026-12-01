@@ -33,11 +33,9 @@ body {
 }
 
 .logo {
-  height: 50px;
-  width: 50px;
+  width: 48px;
+  height: 48px;
   object-fit: contain;
-  filter: invert(1);
-  mix-blend-mode: screen;
 }
 
 .nav a {
