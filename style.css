@@ -1,1 +1,216 @@
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Liberation Sans", "DejaVu Sans", Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+a {
+  color: #0035c7;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #a80030;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* الشريط العلوي بأسلوب Debian/GNU */
+.top-bar {
+  background-color: #f5f5f5;
+  border-bottom: 3px solid #a80030; /* خط Debian الأحمر المميز */
+  padding: 0.75rem 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.site-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #222222;
+  letter-spacing: -0.3px;
+}
+
+.main-nav a {
+  margin-left: 1.2rem;
+  font-weight: bold;
+  color: #333333;
+  font-size: 0.95rem;
+}
+
+.main-nav a:hover {
+  color: #a80030;
+}
+
+/* قسم المقدمة وصندوق الإصدارات */
+.intro-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem 0 1.5rem;
+  flex-wrap: wrap;
+}
+
+.intro-text {
+  flex: 1 1 540px;
+}
+
+.intro-text h1 {
+  font-size: 2rem;
+  color: #111111;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: #555555;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.download-box {
+  flex: 1 1 280px;
+  background-color: #f8f9fa;
+  border: 1px solid #cccccc;
+  border-top: 3px solid #333333;
+  padding: 1rem 1.2rem;
+}
+
+.download-box h3 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+  color: #111111;
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 0.3rem;
+}
+
+.download-box ul {
+  list-style: none;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.download-box li {
+  margin-bottom: 0.4rem;
+}
+
+.btn-debian {
+  display: inline-block;
+  background-color: #a80030;
+  color: #ffffff !important;
+  padding: 0.45rem 0.9rem;
+  font-weight: bold;
+  font-size: 0.9rem;
+  border-radius: 3px;
+}
+
+.btn-debian:hover {
+  background-color: #820025;
+  text-decoration: none;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #dddddd;
+  margin: 1rem 0 1.5rem;
+}
+
+/* تقسيم الأعمدة الكلاسيكي */
+.two-columns {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding-bottom: 2rem;
+}
+
+.col {
+  flex: 1 1 400px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: #111111;
+  border-bottom: 1px solid #cccccc;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.project-item {
+  margin-bottom: 1.4rem;
+}
+
+.project-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.meta {
+  font-family: "Liberation Mono", "DejaVu Sans Mono", monospace;
+  font-size: 0.82rem;
+  color: #555555;
+  margin-bottom: 0.4rem;
+}
+
+.info-box {
+  background-color: #f9f9f9;
+  border: 1px solid #dddddd;
+  padding: 1rem 1.2rem;
+}
+
+.info-box ul {
+  padding-left: 1.2rem;
+}
+
+.info-box li {
+  margin-bottom: 0.5rem;
+}
+
+/* التذييل */
+.site-footer {
+  background-color: #f5f5f5;
+  border-top: 1px solid #cccccc;
+  padding: 1.2rem 0;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #555555;
+  text-align: center;
+}
+
+.footer-note {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: #777777;
+}
