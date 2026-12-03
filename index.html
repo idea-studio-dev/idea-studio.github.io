@@ -1,9 +1,92 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>test</title>
-  </head>
-  <body>
-    <h1>test</h1>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IDEA Studio — Free & Low-Level Software</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="IDEA Studio Logo" class="logo" />
+        <span class="site-title">IDEA Studio</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="https://github.com/idea-studio-dev" target="_blank">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-banner">
+      <div class="intro-text">
+        <h1>IDEA Studio</h1>
+        <p class="subtitle">Independent Systems Programming, Microkernels, and Low-Level Engineering.</p>
+        <p>
+          IDEA Studio focuses on building minimal, transparent, and hardware-conscious software systems—from Unix-like microkernels to zero-bloat system libraries.
+        </p>
+      </div>
+      <div class="download-box">
+        <h3>Latest Releases</h3>
+        <ul>
+          <li><strong>syslib:</strong> v0.1 (Linux x86 / x86_64)</li>
+          <li><strong>Mantix:</strong> GNU Mach base (GPLv2)</li>
+        </ul>
+        <a href="https://github.com/idea-studio-dev" class="btn-debian">Browse Repositories &rarr;</a>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="projects" class="two-columns">
+      <div class="col">
+        <h2>Core Projects</h2>
+        <article class="project-item">
+          <h3><a href="https://github.com/idea-studio-dev">Mantix Microkernel</a></h3>
+          <p class="meta">License: GNU GPLv2 &bull; Architecture: Unix-like (GNU Mach)</p>
+          <p>
+            A Unix-like microkernel project built on top of GNU Mach, designed around modularity, clean IPC mechanisms, and strict adherence to free software principles.
+          </p>
+        </article>
+
+        <article class="project-item">
+          <h3><a href="https://github.com/idea-studio-dev">syslib (v0.1)</a></h3>
+          <p class="meta">Language: C &amp; Assembly &bull; Target: Linux (x86 / x86_64)</p>
+          <p>
+            A lightweight low-level C and Assembly system library engineered specifically for Linux on x86 and x86_64 architectures with zero unnecessary abstractions.
+          </p>
+        </article>
+      </div>
+
+      <div class="col" id="philosophy">
+        <h2>Engineering Principles</h2>
+        <div class="info-box">
+          <ul>
+            <li><strong>Simplicity First:</strong> Clean code without hidden runtime bloat.</li>
+            <li><strong>Hardware Awareness:</strong> Direct, predictable execution on target architectures.</li>
+            <li><strong>Free Software:</strong> Open source code respecting user freedom.</li>
+            <li><strong>Minimal Dependencies:</strong> Built to run cleanly in terminal and minimal environments.</li>
+          </ul>
+        </div>
+
+        <h2 id="about" style="margin-top: 1.5rem;">About IDEA Studio</h2>
+        <p>
+          Founded and developed independently as a solo engineering studio dedicated to low-level systems, operating system internals, and programming language design.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>IDEA Studio &bull; Hosted on GitHub Pages</p>
+      <p class="footer-note">Inspired by the classic simplicity of GNU &amp; Debian web design.</p>
+    </div>
+  </footer>
+</body>
 </html>
